@@ -23,6 +23,10 @@ Links: [https://github.com/BenjyRead/LocalChess](https://github.com/BenjyRead/Lo
 
 Initially started as a university project, LocalChess is a native Android chess app written in Kotlin. It uses Jetpack Compose for the UI. It features playing over-the-board, playing over Bluetooth, and uses JNI-Stockfish for playing against a chess engine.
 
+### benjys-ponytail
+Link: [https://github.com/BenjyRead/benjys-ponytail](https://github.com/BenjyRead/benjys-ponytail)
+
+A no-dependency, incredibly lightweight claude code plugin that drastically reduces token usage and the amount of code needed to solve any given task. A heavily-modified fork of the [ponytail project](https://github.com/dietrichgebert/ponytail) 
 
 ## Get in Touch
 Email: [Benjamin.sebastien.read@gmail.com](mailto:benjamin.sebastien.read@gmail.com)
