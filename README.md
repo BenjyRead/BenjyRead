@@ -26,7 +26,7 @@ Initially started as a university project, LocalChess is a native Android chess 
 ### benjys-ponytail
 Link: [https://github.com/BenjyRead/benjys-ponytail](https://github.com/BenjyRead/benjys-ponytail)
 
-A no-dependency, incredibly lightweight claude code plugin that drastically reduces token usage and the amount of code needed to solve any given task. A heavily-modified fork of the [ponytail project](https://github.com/dietrichgebert/ponytail) 
+A no-dependency, incredibly lightweight claude code plugin that drastically reduces token usage and the amount of code needed to solve any given task. A heavily-modified fork of the [ponytail project](https://github.com/dietrichgebert/ponytail). Written in bash instead of NodeJS.
 
 ## Get in Touch
 Email: [Benjamin.sebastien.read@gmail.com](mailto:benjamin.sebastien.read@gmail.com)
