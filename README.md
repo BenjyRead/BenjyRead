@@ -1,8 +1,8 @@
 ## Hello, I'm Benjy
 
-I'm a recent Cardiff University graduate, having completed a First Class degree in Software Engineering, and have been programming for almost a decade. I have experience working with a variety of clients including cybersecurity firms, NHS trusts, and small businesses.
+I'm a recent Cardiff University graduate, having completed a First Class (Roughly 3.8-4.0 GPA) degree in Software Engineering, and have been programming for over a decade. I have experience working with a variety of clients including cybersecurity firms, NHS trusts, and small businesses, and am currently working full-time at Everfox LTD on their secure data-transfer platform, CDR.  
 
-My best programming languages are Python, Rust, Kotlin, and Typescript, but I have experience in a wide variety of languages, technologies and disciplines. 
+Nowadays I'm almost completely language agnostic, even without LLMs I can pick them up extremely quickly, currently at work I'm using C++, but I'm most experienced in Python, and my dissertation (A hardened package registry that pre-emptively defends software supply chain attacks) was written in Go and Typescript.   
 
 ![](https://counter.kuber.studio/BenjyRead/dark/count.svg)
 
